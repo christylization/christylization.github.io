@@ -129,10 +129,10 @@ import{j as e,g as o,d as s,r as h,a as x,b as r,i as p,R as y,c as w,P as f,e a
 <div class="carousel" id="customCarousel">
   <div class="carousel-inner">
     <img src="/UZ_NE1.webp" alt="Image 1"
-        class="active" loading="eager" fetchpriority="high">
-    <img src="/UZ_NE2.webp" alt="Image 2"  loading="eager">
-    <img src="/UZ_NE3.webp" alt="Image 3" loading="eager">
-    <img src="/UZ_NE4.webp" alt="Image 4" loading="eager"> </div>
+        class="active" loading="lazy" fetchpriority="high">
+    <img src="/UZ_NE2.webp" alt="Image 2"  loading="lazy">
+    <img src="/UZ_NE3.webp" alt="Image 3" loading="lazy">
+    <img src="/UZ_NE4.webp" alt="Image 4" loading="lazy"> </div>
 
   <button type="button" class="close-btn" aria-label="Close popup">&times;</button>
   <button type="button" class="carousel-btn prev" aria-label="Previous slide">❮</button>
